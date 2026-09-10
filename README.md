@@ -1,9 +1,14 @@
 # Massify
 
-- Rebranding ID: 681617a6b61e49fca4745e5a
-- User ID: 632da983c01bdf2d1af52981
-- App name: Massify
-- Product name: Button Sender
+Massify by Massify.
 
-App logo: https://api.digibulkmarketing.com/media/rebranding/massify/logo.png
-![App Logo](https://api.digibulkmarketing.com/media/rebranding/massify/logo.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/massify/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Massify** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/massify/releases/latest) and reinstall.
